@@ -17,11 +17,11 @@ The store app is a software that helps customers purchase products from your bus
 * The manager should be able to replenish inventory
 
 ## Models:
-Customer
-Location
-Orders
-Product
-Note: add as much models as you would need for your design
+* Customer
+* Location
+* Orders
+* Product
+#### Note: add as much models as you would need for your design
 
 ## Additional requirements:
 * Exception Handling
