@@ -1,0 +1,21 @@
+# HTML
+* Fundamentals (Elements, Attributes, Doctype, HTML 5)
+* Multimedia (Audio, Canvas, Video)
+* Forms (Input, Validation)
+# CSS
+* Fundamentals (rule, property, cascade, inheritance, box model, media query, positioning, Responsive Design, display, common properties, external/internal/inline)
+* Selectors (Omni, Tag, Class, Id, Parent-Child, Ancestor-Descendant, Sibling, Pseudo-Classes, Pseudo-Elements)
+# ASP.NET MVC
+* MVC Concepts (Model, View, Controller)
+* Request lifecycle (DNS, HTTP, request, response)
+* ASP.NET Core (Web server, Host, Middleware)
+* Controller (Actions, HTTP Verbs)
+* Model (DataAnnotations, viewmodel)
+* View (Razor, strongly-typed, weakly-typed, Layout, ViewData, ViewBag, TempData, partial views)
+* Routing (Global, attribute (controller, action), route parameters)
+* Validation (Server, client, CSRF, anti-forgery token)
+* Filters (Authorization, Exception, Resource, Action, Result)
+* Helpers (HTML, Tag, Custom)
+* Model binding (Route parameters, query string, form data)
+* Dependency injection (Singleton, Scoped, Transient, FromServices)
+* Testing (Mock, Moq, integration testing)
